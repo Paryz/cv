@@ -1,0 +1,270 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Kamil Zieliński — CV</title>
+  <meta name="description" content="Kamil Zieliński — Senior Elixir Developer (CV)" />
+  <style>
+    :root{
+      --bg:#0b1020; --card:#0f1733; --text:#e8ecff; --muted:#b7c0ff;
+      --accent:#7aa2ff; --line: rgba(255,255,255,.12);
+    }
+    *{box-sizing:border-box}
+    body{
+      margin:0; font:15px/1.55 system-ui,-apple-system,Segoe UI,Roboto,Helvetica,Arial;
+      background: radial-gradient(1200px 700px at 10% -10%, rgba(122,162,255,.25), transparent),
+                  radial-gradient(900px 600px at 100% 0%, rgba(122,162,255,.15), transparent),
+                  var(--bg);
+      color:var(--text);
+    }
+    a{color:var(--accent); text-decoration:none}
+    a:hover{text-decoration:underline}
+    .wrap{max-width:980px; margin:40px auto; padding:0 18px}
+    header{
+      display:flex; flex-wrap:wrap; gap:18px; align-items:flex-start;
+      border:1px solid var(--line); background:rgba(15,23,51,.75);
+      backdrop-filter: blur(8px); border-radius:16px; padding:22px;
+    }
+    .name{flex:1; min-width:260px}
+    h1{margin:0 0 6px 0; font-size:30px; letter-spacing:.2px}
+    .tagline{margin:0; color:var(--muted)}
+    .contact{
+      min-width:280px; display:grid; gap:6px; padding-top:4px
+    }
+    .pillrow{display:flex; flex-wrap:wrap; gap:8px; margin-top:12px}
+    .pill{
+      border:1px solid var(--line); background:rgba(255,255,255,.04);
+      padding:6px 10px; border-radius:999px; color:var(--muted)
+    }
+    main{display:grid; grid-template-columns: 1.2fr .8fr; gap:18px; margin-top:18px}
+    @media (max-width: 860px){ main{grid-template-columns:1fr} }
+    section{
+      border:1px solid var(--line); background:rgba(15,23,51,.62);
+      backdrop-filter: blur(8px); border-radius:16px; padding:18px;
+    }
+    h2{margin:0 0 10px 0; font-size:18px}
+    .job{padding:14px 0; border-top:1px solid var(--line)}
+    .job:first-of-type{border-top:0; padding-top:0}
+    .job h3{margin:0; font-size:16px}
+    .meta{color:var(--muted); margin:3px 0 10px 0; font-size:13px}
+    ul{margin:8px 0 0 18px; padding:0}
+    li{margin:6px 0}
+    .small{color:var(--muted); font-size:13px}
+    footer{
+      margin:18px 0 40px; color:var(--muted); font-size:12px; text-align:center
+    }
+  </style>
+
+  <!-- Optional: basic structured data -->
+  <script type="application/ld+json">
+  {
+    "@context":"https://schema.org",
+    "@type":"Person",
+    "name":"Kamil Zieliński",
+    "email":"mailto:zielinskikamil1990@gmail.com",
+    "telephone":"+48 513 082 101",
+    "sameAs":[
+      "https://www.linkedin.com/in/kamil-zieli%C5%84ski-38b6bb90/"
+    ],
+    "knowsAbout":["Elixir","Phoenix","SQL","React","TypeScript","Elm","Docker","Clean code","Remote work"]
+  }
+  </script>
+</head>
+
+<body>
+  <div class="wrap">
+    <header>
+      <div class="name">
+        <h1>Kamil Zieliński</h1>
+        <p class="tagline">Senior Elixir Developer • Remote-ready • Clean code mindset</p>
+
+        <div class="pillrow" aria-label="Highlights">
+          <span class="pill">Elixir / Phoenix</span>
+          <span class="pill">SQL</span>
+          <span class="pill">Docker</span>
+          <span class="pill">Kafka</span>
+          <span class="pill">React / TypeScript</span>
+          <span class="pill">Functional Programming</span>
+          <span class="pill">Leadership</span>
+        </div>
+      </div>
+
+      <div class="contact" aria-label="Contact">
+        <div><strong>Phone:</strong> <a href="tel:+48513082101">+48 513 082 101</a></div>
+        <div><strong>Email:</strong> <a href="mailto:zielinskikamil1990@gmail.com">zielinskikamil1990@gmail.com</a></div>
+        <div><strong>LinkedIn:</strong> <a href="https://www.linkedin.com/in/kamil-zieli%C5%84ski-38b6bb90/" rel="noopener">Profile</a></div>
+        <div><strong>GitHub:</strong> <a href="https://github.com/Paryz" target="_blank">github.com/Paryz</a></div>
+        <div><strong>Citizenship:</strong> <span class="small">Polish</span></div>
+        <div><strong>Languages:</strong> <span class="small">English (C1), Spanish (A1)</span></div>
+      </div>
+    </header>
+
+    <main>
+      <section aria-label="Work history">
+        <h2>Work Experience</h2>
+
+        <div class="job">
+          <h3>Senior Elixir Developer — theScore</h3>
+          <div class="meta">Feb 2022 – Nov 2025 • Toronto / Remote (Canada)</div>
+          <ul>
+            <li>Designed and delivered backend features in Elixir/Phoenix with a focus on reliability, performance, and maintainability.</li>
+            <li>Collaborated with product, mobile, and data stakeholders to refine requirements and ship incremental improvements.</li>
+            <li>Improved observability (logging/metrics/tracing) and participated in incident response and post-mortems.</li>
+            <li>Contributed to architecture discussions, technical RFCs, and pragmatic trade-offs for scalable systems.</li>
+            <li>Raised code quality through reviews, refactoring, testing practices, and clean-code standards.</li>
+          </ul>
+        </div>
+
+        <div class="job">
+          <h3>Senior Elixir Developer — Backend Lead — The Widlarz Group</h3>
+          <div class="meta">Nov 2020 – Feb 2022 • Remote (Poland)</div>
+          <ul>
+            <li>Led backend delivery: planning milestones, aligning on API contracts, and ensuring predictable execution.</li>
+            <li>Owned technical direction for Elixir services (Phoenix, background jobs, integrations), balancing speed and robustness.</li>
+            <li>Mentored developers via pairing, reviews, and coaching on patterns, testing, and maintainable architecture.</li>
+            <li>Set up / improved CI/CD, deployment processes, and environment parity using containers where appropriate.</li>
+            <li>Coordinated with frontend/mobile to unblock work and maintain a high-quality developer experience.</li>
+          </ul>
+        </div>
+
+        <div class="job">
+          <h3>Elixir Developer — Recruitee</h3>
+          <div class="meta">Mar 2020 – Dec 2020 • Remote (Poland)</div>
+          <ul>
+            <li>Implemented product features and backend improvements in Elixir within a collaborative, iterative delivery process.</li>
+            <li>Worked on data persistence and query performance (SQL), ensuring correctness and scalability.</li>
+            <li>Improved test coverage and helped keep services stable through careful rollout and monitoring.</li>
+            <li>Partnered with cross-functional teams to resolve production issues and reduce recurring operational pain.</li>
+          </ul>
+        </div>
+
+        <div class="job">
+          <h3>Elixir Developer &amp; Team Leader — Netguru</h3>
+          <div class="meta">Nov 2018 – Mar 2020 • Remote (Poland)</div>
+          <ul>
+            <li>Delivered client-facing backend work in Elixir/Phoenix, ensuring clear communication and high-quality outcomes.</li>
+            <li>Led a small team: task breakdown, prioritization, peer reviews, and continuous improvement of delivery habits.</li>
+            <li>Defined coding standards and helped establish consistent practices for testing, documentation, and releases.</li>
+            <li>Supported estimation and stakeholder updates, highlighting risks early and proposing mitigations.</li>
+          </ul>
+        </div>
+
+        <div class="job">
+          <h3>Elixir Developer — Netguru</h3>
+          <div class="meta">Mar 2018 – Nov 2018 • Remote (Poland)</div>
+          <ul>
+            <li>Built and maintained backend components, APIs, and integrations using Elixir.</li>
+            <li>Collaborated closely with frontend teams to ensure robust interfaces and smooth product delivery.</li>
+            <li>Contributed to refactoring and improving existing services for clarity and long-term maintainability.</li>
+          </ul>
+        </div>
+
+        <div class="job">
+          <h3>Ruby on Rails Developer — Netguru</h3>
+          <div class="meta">Dec 2017 – Mar 2018 • Remote (Poland)</div>
+          <ul>
+            <li>Developed Rails features and APIs, focusing on readable code, tests, and reliable deployments.</li>
+            <li>Fixed bugs, improved performance hotspots, and kept close alignment with product requirements.</li>
+          </ul>
+        </div>
+
+        <div class="job">
+          <h3>Junior Ruby on Rails Developer — Netguru</h3>
+          <div class="meta">Sep 2017 – Dec 2017 • Warsaw (Poland)</div>
+          <ul>
+            <li>Implemented well-scoped features under guidance, learning team conventions and best practices.</li>
+            <li>Supported QA and production stability through careful debugging and incremental fixes.</li>
+          </ul>
+        </div>
+
+        <div class="job">
+          <h3>Structural Designer Assistant / BIM Coordinator — WSP</h3>
+          <div class="meta">Jul 2015 – Sep 2017 • Warsaw (Poland)</div>
+          <ul>
+            <li>Coordinated BIM workflows, model quality, and cross-discipline collaboration to reduce rework.</li>
+            <li>Supported structural design documentation and ensured consistency with internal standards and project needs.</li>
+            <li>Helped manage model versioning, issue tracking, and delivery of coordinated design packages.</li>
+          </ul>
+        </div>
+
+        <div class="job">
+          <h3>Structural Designer Assistant / BIM Coordinator — Nazbud</h3>
+          <div class="meta">Jun 2014 – Jul 2015 • Warsaw (Poland)</div>
+          <ul>
+            <li>Assisted with structural design tasks and maintained coordinated BIM models for project delivery.</li>
+            <li>Supported drawing/documentation production and internal reviews for accuracy and completeness.</li>
+          </ul>
+        </div>
+      </section>
+
+      <section>
+        <h2>Highlighted Projects</h2>
+
+	<ul>
+	  <li>
+	    <strong>
+	      <a href="https://github.com/opencubeware/ocw_webpage" target="_blank">
+		OpenCubeWare Dashboard
+	      </a>
+	    </strong>
+	    – Designed and implemented a real-time competition dashboard backend using Elixir and Phoenix, utilizing PubSub and WebSockets to deliver low-latency live updates. Built interactive user interfaces with Phoenix LiveView and ensured reliability through automated testing.
+	  </li>
+
+	  <li>
+	    <strong>
+	      <a href="https://github.com/Paryz/senior_santa" target="_blank">
+		Senior Santa
+	      </a>
+	    </strong>
+	    – Developed an end-to-end reservation and booking system for a production nonprofit platform using Elixir and Phoenix LiveView. Implemented real-time availability, user flows, and state management with a focus on performance, correctness, and long-term maintainability.
+	  </li>
+
+	  <li>
+	    <strong>
+	      <a href="https://github.com/Paryz/rc_calculator" target="_blank">
+		Reinforcement Calculator
+	      </a>
+	    </strong>
+	    – Built a domain-driven engineering application translating civil engineering design rules into software, enabling structural engineers to accurately calculate required reinforcement for concrete beams through a clear, validated computation workflow.
+	  </li>
+	</ul>
+
+        <h2 style="margin-top:20px;">Skills</h2>
+        <ul>
+          <li>Elixir / Phoenix • SQL • REST & GraphQL APIs • Oban • Ecto</li>
+          <li>React • TypeScript • Elm</li>
+          <li>Docker • CI/CD (CircleCI, GitHub Actions, Jenkins) • Cloud deployments</li>
+          <li>Messaging Systems (Kafka, rabbitmq)</li>
+          <li>Clean Code • TDD • Team Collaboration</li>
+        </ul>
+
+        <h2 style="margin-top:16px;">Education</h2>
+        <div>
+          <strong>Civil Engineering, B.Sc</strong><br />
+          <span class="small">Warsaw University of Technology — Oct 2009 – Jul 2014</span>
+        </div>
+
+       <h2 style="margin-top:16px;">Hobbies</h2>
+        <p class="small">
+          Triathlon • Traveling • Witcher series • 3D printing • Work ergonomics • Rubik’s Cube • Star Wars •
+          Miniature painting • Piano • Gym
+        </p>
+
+        <h2 style="margin-top:16px;">Consent</h2>
+        <p class="small">
+          I hereby give consent for my personal data to be processed for recruitment purposes related to the position I am applying for.
+        </p>
+      </section>
+    </main>
+
+    <footer>
+      © <span id="y"></span> Kamil Zieliński • Built for GitHub Pages
+    </footer>
+  </div>
+
+  <script>
+    document.getElementById("y").textContent = new Date().getFullYear();
+  </script>
+</body>
+</html>
